@@ -7,8 +7,9 @@ import javax.persistence.GeneratedValue;
 import javax.persistence.GenerationType;
 import javax.persistence.Id;
 import javax.persistence.Table;
+import javax.persistence.NamedQuery;
 
-
+@NamedQuery(name = "Emmission.findAll", query = "SELECT e FROM Emmission e")
 @Entity
 @Table(name="Emmissions")
 public class Emmission {
